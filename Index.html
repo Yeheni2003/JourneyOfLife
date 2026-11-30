@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Birthday Experience ❤️</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <section id="loading-screen">
+
+        <div class="hearts">
+            <span>❤️</span>
+            <span>💖</span>
+            <span>💕</span>
+            <span>❤️</span>
+            <span>💖</span>
+            <span>💕</span>
+        </div>
+
+        <div class="loading-content">
+
+            <h1>The Birthday Experience ❤️</h1>
+
+            <p id="loading-text">
+                Loading Love...
+            </p>
+
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PASSWORD SCREEN -->
+
+    <section id="password-screen" class="hidden">
+
+        <div class="card">
+
+            <h2>Enter Your Nickname ❤️</h2>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Your Nickname">
+
+            <button onclick="checkPassword()">
+                Unlock ❤️
+            </button>
+
+            <p id="error-message"></p>
+
+        </div>
+
+    </section>
+
+    <!-- HERO -->
+
+    <section id="hero-screen" class="hidden">
+
+        <div class="hero-content">
+
+            <h1 id="typewriter"></h1>
+
+            <button onclick="showDashboard()">
+                Begin Journey ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD -->
+
+    <section id="dashboard-screen" class="hidden">
+
+    <div class="dashboard-intro">
+
+    <h1>❤️ A Little World Built Just For You ❤️</h1>
+
+    <p>
+
+        This isn't a website.
+
+        <br><br>
+
+        It's a collection of memories,
+        wishes, photos and feelings
+        that became special because of you.
+
+        <br><br>
+
+        Some will make you smile.
+
+        <br><br>
+
+        Some might embarrass you. 😂
+
+        <br><br>
+
+        But every single one was written
+        with love.
+
+        ❤️
+
+    </p>
+
+</div>
+
+    <div class="heart-layout">
+
+        <div class="dashboard-card reveal-card" onclick="openMemories()">
+            📖
+            <span>Memories</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openGallery()">
+            📸
+            <span>Museum of Us</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openLetters()">
+            💌
+            <span>Letters Never Sent</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openWishTree()">
+            🌳
+            <span>Wish Tree</span>
+        </div>
+
+        <div class="heart-center reveal-card" ondblclick="showSecretLove()">
+
+            ❤️
+
+            <h2>Mage Manika</h2>
+
+            <p id="love-counter"></p>
+
+            <p>
+                Every card on this page exists
+                because you became one of my
+                favorite parts of life.
+            </p>
+
+            <small>
+                 Double Click ❤️
+            </small>
+
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openQuiz()">
+            🎮
+            <span>Couple Quiz</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openEvaluation()">
+            🏆
+            <span>Husband Evaluation</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openOffice()">
+            🗂️
+            <span>Top Secret Office Files</span>
+        </div>
+
+        <div class="dashboard-card reveal-card" onclick="openCake()">
+            🎂
+            <span>Make A Wish</span>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- MEMORIES -->
+
+    <section id="memories-screen" class="hidden">
+
+        <h1>❤️ The Journey Of Us ❤️</h1>
+
+        <p class="heart-intro">
+
+        Every memory below is a piece
+        of the heart you helped build.
+
+        <br><br>
+
+        Open them one by one
+        and watch it light up.
+
+        ❤️
+
+        </p>
+        <button class="back-btn" onclick="goBackToDashboard()">
+            ← Dashboard
+        
+        </button>
+        <h3 id="memory-progress">
+            Memories Unlocked ❤️ 0/9
+        </h3>
+
+        <button
+            id="final-memory-btn"
+            class="hidden"
+            onclick="showFinalMemory()">
+                🌟 One More Memory Awaits...
+
+        </button>
+
+        <div class="memory-heart">
+
+            <div class="memory-piece m1"
+                onclick="showMemory(1,this)">
+                ❤️
+            </div>
+
+            <div class="memory-piece m2"
+                onclick="showMemory(2,this)">
+                🐚
+            </div>
+
+            <div class="memory-piece m3"
+                onclick="showMemory(3,this)">
+                ⛪
+            </div>
+
+            <div class="memory-piece m4"
+                onclick="showMemory(4,this)">
+                💊
+            </div>
+
+            <div class="memory-piece m5"
+                onclick="showMemory(5,this)">
+                🐢
+            </div>
+
+            <div class="memory-piece m6"
+                onclick="showMemory(6,this)">
+                📍
+            </div>
+
+            <div class="memory-piece m7"
+                onclick="showMemory(7,this)">
+                🎬
+            </div>
+
+            <div class="memory-piece m8"
+                onclick="showMemory(8,this)">
+                🎂
+            </div>
+
+            <div class="giant-heart">
+                ❤️ 
+            </div>
+
+            <div class="memory-piece m9"
+                onclick="showMemory(9,this)">
+                ❤️‍🩹
+            </div>
+            ``
+
+        </div>
+        
+
+        <div id="memory-content"></div>
+
+    </section>
+
+    <!-- FINAL MEMORY POPUP -->
+    <div id="final-popup" class="popup">
+
+    <div class="popup-card">
+
+        <h2>🌟 And This Isn't the End...</h2>
+
+        <p>
+
+            Every memory on this page reminds me how lucky I am to have you.
+            <br><br>
+
+            Some memories are big.
+            <br><br>
+
+            Some are wonderfully ordinary.
+            <br><br>
+
+            But every single one has become part of the story we're writing together.
+            <br><br>
+
+            And I can't wait to make thousands more with you.
+            <br><br>
+
+            Happy Birthday, mage watinama wasthuwa. ❤️
+
+        </p>
+
+        <button onclick="closePopup()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<!--QUIZ SCREEN-->
+<section id="quiz-screen" class="hidden">
+    <h1>❤️ Couple Quiz ❤️</h1>
+    <button class="back-btn" onclick="goBackToDashboardFromQuiz()">
+            ← Dashboard
+        </button>
+    <p class="quiz-subtitle">
+        How Well Do You Remember Our Story?
+    </p>
+    <p>
+        Let's see if you've been paying attention...
+    </p>
+    <h3 id="score-display">
+        Score: 0
+    </h3>
+    <div class="quiz-box" id="quiz-box">
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+    </div>
+    <div id="quiz-message"></div>
+</section>
+
+<section id="wish-screen" class="hidden">
+
+    <h1>🌳 Our Wish Tree ❤️</h1>
+
+    <button class="back-btn" onclick="goBackToDashboardFromWish()">
+            ← Dashboard
+        </button>
+
+    <p>
+        Click a leaf to reveal a wish ❤️
+    </p>
+
+    <div class="wish-grid">
+
+        <div class="leaf" onclick="showWish(1)">🍃</div>
+        <div class="leaf" onclick="showWish(2)">🍃</div>
+        <div class="leaf" onclick="showWish(3)">🍃</div>
+        <div class="leaf" onclick="showWish(4)">🍃</div>
+        <div class="leaf" onclick="showWish(5)">🍃</div>
+        <div class="leaf" onclick="showWish(6)">🍃</div>
+        <div class="leaf" onclick="showWish(7)">🍃</div>
+        <div class="leaf" onclick="showWish(8)">🍃</div>
+        <div class="leaf" onclick="showWish(9)">🍃</div>
+        <div class="leaf" onclick="showWish(10)">🍃</div>
+        <div class="leaf" onclick="showWish(11)">🍃</div>
+        <div class="leaf" onclick="showWish(12)">🍃</div>
+
+    </div>
+    <button
+        id="special-wish-btn"
+        class="hidden"
+        onclick="showSpecialWish()">
+
+        ✨ One Final Wish Awaits...
+    </button>
+
+    <div id="wish-content"></div>
+
+</section>
+<!-- WISH POPUP -->
+
+<div id="wish-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <h2 id="wish-title"></h2>
+
+        <p id="wish-text"></p>
+
+        <button onclick="closeWishPopup()">
+            Close ❤️
+        </button>
+
+    </div>
+
+</div>
+<!-- SPECIAL WISH POPUP -->
+
+<div id="special-wish-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="special-wish-content"></div>
+
+        <button onclick="closeSpecialWish()">
+            ❤️ Hold This Wish Close
+        </button>
+
+    </div>
+
+</div>
+<!-- LOVE LETTERS -->
+
+<section id="letters-screen" class="hidden">
+
+    <h1>💌 Letters Never Sent</h1>
+
+    <button class="back-btn" onclick="goBackToDashboardFromLetters()">
+            ← Dashboard
+        </button>
+
+    <p class="letters-intro">
+
+        Some feelings are difficult to say out loud.
+
+        <br><br>
+
+        Maybe that's why they became letters.
+
+        <br><br>
+
+        Choose an envelope. ❤️
+
+    </p>
+
+    <div class="letters-grid">
+
+        <div class="envelope" onclick="showLetter(1,this)">
+            ✉️
+        </div>
+
+        <div class="envelope" onclick="showLetter(2,this)">
+            💌
+        </div>
+
+        <div class="envelope" onclick="showLetter(3,this)">
+            📩
+        </div>
+
+        <div class="envelope" onclick="showLetter(4,this)">
+            🕊️
+        </div>
+
+        <div class="envelope" onclick="showLetter(5,this)">
+            🎀
+        </div>
+
+    </div>
+
+    <button
+    id="special-letter-btn"
+    class="hidden"
+    onclick="openSpecialLetter()">
+
+    ✨ One Last Letter I Was Afraid To Write...
+
+    </button>
+
+</section>
+
+<!-- LETTER POPUP -->
+
+<div id="letter-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="letter-content"></div>
+
+        <button onclick="closeLetter()">
+
+            Close ❤️
+
+        </button>
+
+    </div>
+
+</div>
+<!-- SPECIAL LETTER SCREEN -->
+
+<section
+id="special-letter-screen"
+class="hidden">
+
+    <h1>
+        ✨ A Letter Written In The Stars
+    </h1>
+
+    <p>
+
+        Some letters are easy to write.
+
+        <br><br>
+
+        Some letters take courage.
+
+        <br><br>
+
+        And one letter...
+
+        I've carried in my heart for a very long time.
+
+    </p>
+
+    <h3>
+        Click every star ❤️
+    </h3>
+
+    <div class="star-grid">
+
+        <div
+        class="star"
+        onclick="revealStar(1,this)">
+        ⭐
+        </div>
+
+        <div
+        class="star"
+        onclick="revealStar(2,this)">
+        ⭐
+        </div>
+
+        <div
+        class="star"
+        onclick="revealStar(3,this)">
+        ⭐
+        </div>
+
+        <div
+        class="star"
+        onclick="revealStar(4,this)">
+        ⭐
+        </div>
+
+        <div
+        class="star"
+        onclick="revealStar(5,this)">
+        ⭐
+        </div>
+
+    </div>
+
+    <div id="star-message"></div>
+
+    <button
+        id="final-star-btn"
+        class="hidden"
+        onclick="showFinalLetter()">
+
+        🌟 One Last Star
+
+    </button>
+
+</section>
+
+<div id="final-letter-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="final-letter-content"></div>
+
+        <button onclick="closeFinalLetter()">
+
+            ❤️ Place This Letter In My Heart
+
+        </button>
+
+    </div>
+
+</div>
+
+<section id="evaluation-screen" class="hidden">
+
+    <h1>🏆 Husband Evaluation Report</h1>
+
+    <button class="back-btn" onclick="goBackToDashboardFromEvaluation()">
+            ← Dashboard
+        </button>
+
+    <p>
+
+        Official Performance Review
+
+        <br><br>
+
+        Employee:
+        <b>Mage Manika ❤️</b>
+
+    </p>
+
+    <div class="evaluation-grid">
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(1)">
+
+            ❤️ Caring Ability
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(2)">
+
+            📸 Selfie Transformation
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(3)">
+
+            🍽️ Health Management
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(4)">
+
+            👔 Grooming Standards
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(5)">
+
+            🎨 Fashion Recovery
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(6)">
+
+            ⏰ Attention Allocation
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(7)">
+
+            🤗 Cuddle Comfort
+
+        </div>
+
+        <div
+        class="evaluation-card"
+        onclick="showEvaluation(8)">
+
+            👨‍👩‍👧 Family Love
+
+        </div>
+
+        <div class="evaluation-card" onclick="showEvaluation(9)">
+            🔐 Trust Level
+        </div>
+
+        <div class="evaluation-card" onclick="showEvaluation(10)">
+            👀 Office Eye Contact
+        </div>
+
+    </div>
+
+    <button
+    id="final-evaluation-btn"
+    class="hidden"
+    onclick="showFinalEvaluation()">
+
+        🏆 View Final Result
+
+    </button>
+
+</section>
+
+<div id="evaluation-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="evaluation-content"></div>
+
+        <button onclick="closeEvaluation()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<!-- GALLERY -->
+
+<section id="gallery-screen" class="hidden">
+
+    <h1>📸 The Museum Of Us ❤️</h1>
+
+    <button class="back-btn" onclick="goBackToDashboardFromGallery()">
+            ← Dashboard
+        </button>
+
+    <p class="gallery-intro">
+
+        Every photo here holds a story.
+
+        <br><br>
+
+        Click a memory to relive it. ❤️
+
+    </p>
+
+    <div class="gallery-grid">
+
+        <div class="polaroid"
+        onclick="showPhoto(1,this)">
+
+            <img src="images/seashell.jpg">
+            <p>🐚 Seashell</p>
+
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(2,this)">
+            <img src ="images/thalawila.jpg">
+            <p>⛪ Prayer</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(3,this)">
+           <img src="images/tortoise.jpg">
+            <p>🐢 Tortoises</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(4,this)">
+            <img src="images/fathersday.jpg">
+            <p>🎂 Father's Day</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(5,this)">
+            <img src="images/wallet.jpg">
+            <p>👛 Wallet Corner</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(6,this)">
+            <img src="images/haircut.jpg">
+            <p>✂️ Favorite Haircut</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(7,this)">
+            <img src="images/midnightselfie.jpg">
+            <p>🌙 Midnight Selfie</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(8,this)">
+            <img src="images/blueshirt.jpg">
+            <p>💙 Blue Polo</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(9,this)">
+            <img src="images/note.jpg">
+            <p>📝 The Note</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(10,this)">
+            <img src="images/medicine.jpg">
+            <p>💊 Hena Wishabeeja</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(11,this)">
+            <img src="images/velvetbed.jpg">
+            <p>🛏️ Written On Velvet</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(12,this)">
+            <img src="images/belt.jpg">
+            <p>🎁 The Belt, Worn</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(13,this)">
+            <img src="images/nightdress.jpg">
+            <p>🌙 "I'm With You"</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(14,this)">
+            <img src="images/hairband.jpg">
+            <p>🎀 The Hair Band</p>
+        </div>
+
+        <div class="polaroid" onclick="showPhoto(15,this)">
+            <img src="images/birthdayshirt.jpg">
+            <p>👔 The Birthday Shirt</p>
+        </div>
+
+    </div>
+
+    <button
+    id="secret-photo-btn"
+    class="hidden"
+    onclick="showSecretPhoto()">
+
+        🔒 One Final Photo Awaits...
+
+    </button>
+
+</section>
+
+<div id="photo-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="photo-content"></div>
+
+        <button onclick="closePhoto()">
+            ❤️ Close
+        </button>
+
+    </div>
+
+</div>
+
+<div id="secret-photo-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="secret-photo-content"></div>
+
+        <button onclick="closeSecretPhoto()">
+            ❤️ Keep This Memory
+        </button>
+
+    </div>
+
+</div>
+
+<div id="secret-love-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <h2>✨ Secret Found ✨</h2>
+
+        <p>
+
+            If life ever gives us another chapter...
+
+            <br><br>
+
+            Another world.
+
+            <br><br>
+
+            Another lifetime.
+
+            <br><br>
+
+            I hope I find you again.
+
+            <br><br>
+
+            Because my favourite place
+
+            has never been a location.
+
+            <br><br>
+
+            It has always been you.
+
+            ❤️
+
+        </p>
+
+        <button onclick="closeSecretLove()">
+
+            ❤️ Close
+
+        </button>
+
+    </div>
+
+</div>
+
+    
+
+<!-- TOP SECRET OFFICE FILES -->
+
+<section id="office-screen" class="hidden">
+
+    <button class="back-btn" onclick="goBackToDashboardFromOffice()">
+        ← Dashboard
+    </button>
+
+    <h1>🗂️ Top Secret Office Files</h1>
+
+    <p class="office-intro">
+
+        To everyone in the office, it's simple.
+
+        <br><br>
+
+        He is the supervisor. She is the intern.
+
+        <br><br>
+
+        But some files were never meant for the office to read. 🤫
+
+        <br><br>
+
+        <b>Open each case file.</b>
+
+    </p>
+
+    <h3 id="case-progress">Cases Opened 🔍 0/5</h3>
+
+    <div class="case-grid">
+
+        <div class="case-file" onclick="showCase(1,this)">
+            <span class="case-tab">CASE 001</span>
+            🔑
+            <p>Trusted With Everything</p>
+        </div>
+
+        <div class="case-file" onclick="showCase(2,this)">
+            <span class="case-tab">CASE 002</span>
+            🎥
+            <p>The Interview Footage</p>
+        </div>
+
+        <div class="case-file" onclick="showCase(3,this)">
+            <span class="case-tab">CASE 003</span>
+            🎁
+            <p>Operation: Teacher's Day</p>
+        </div>
+
+        <div class="case-file" onclick="showCase(4,this)">
+            <span class="case-tab">CASE 004</span>
+            👔
+            <p>The Birthday Shirt</p>
+        </div>
+
+        <div class="case-file" onclick="showCase(5,this)">
+            <span class="case-tab">CASE 005</span>
+            🚨
+            <p>Evidence Of Misconduct</p>
+        </div>
+
+    </div>
+
+    <button
+    id="case-closed-btn"
+    class="hidden"
+    onclick="showCaseClosed()">
+
+        📁 Read The Final Report
+
+    </button>
+
+</section>
+
+<div id="office-popup" class="wish-popup">
+
+    <div class="wish-card">
+
+        <div id="office-content"></div>
+
+        <button onclick="closeCase()">
+            🤫 Close File
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MAKE A WISH -->
+
+<section id="cake-screen" class="hidden">
+
+    <button class="back-btn" onclick="goBackToDashboardFromCake()">
+        ← Dashboard
+    </button>
+
+    <h1>🎂 Make A Wish, Mage Manika</h1>
+
+    <p class="cake-intro">
+
+        Close your eyes.
+
+        <br><br>
+
+        Make a wish.
+
+        <br><br>
+
+        Then blow out every candle, one by one. ❤️
+
+    </p>
+
+    <div class="candles">
+        <div class="candle" onclick="blowCandle(1,this)">🕯️</div>
+        <div class="candle" onclick="blowCandle(2,this)">🕯️</div>
+        <div class="candle" onclick="blowCandle(3,this)">🕯️</div>
+        <div class="candle" onclick="blowCandle(4,this)">🕯️</div>
+        <div class="candle" onclick="blowCandle(5,this)">🕯️</div>
+    </div>
+
+    <div class="cake">🎂</div>
+
+    <p id="candle-message"></p>
+
+    <div id="cake-final" class="hidden">
+
+        <h2>🎉 Happy Birthday, My Next Life Husband 🎉</h2>
+
+        <p>
+
+            I hope every wish you just made comes true.
+
+            <br><br>
+
+            And if one of those wishes was me...
+
+            <br><br>
+
+            consider it already granted. ❤️
+
+            <br><br>
+
+            In this life, in the next one,
+            and in every life after that.
+
+        </p>
+
+        <button onclick="relightCandles()">
+            🕯️ Light Them Again
+        </button>
+
+    </div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
